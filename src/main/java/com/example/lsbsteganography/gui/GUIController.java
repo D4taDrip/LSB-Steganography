@@ -292,7 +292,7 @@ public class GUIController {
         imagePanel.setAlignment(Pos.CENTER);
         imagePanel.setPadding(new Insets(10.0));
 
-        // 🔥 Фиксируем размер HBox
+        //  Фиксируем размер HBox
         double totalWidth = 3 * 300 + 2 * 20 + 2 * 10; // 3 колонки + отступы между ними + padding
         double totalHeight = 400 + 2 * 10;             // высота колонки + padding сверху и снизу
 
